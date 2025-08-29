@@ -1,7 +1,7 @@
 # Office元数据编辑器
 一个轻量级的Office文件元数据查看和编辑工具，支持主流Office文件格式和所有Office文件属性。
 
-[English README](docs/README_en.md)
+[English README](docs/readme_en.md)
 
 ## 🚀 快速开始
 -   **[下载最新版本](https://github.com/VirusCollector/MetadataEditor/releases)**
